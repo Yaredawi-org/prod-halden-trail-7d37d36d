@@ -1,0 +1,14 @@
+[project]
+name = "halden-bot"
+version = "1.0.0"
+description = "Policy-driven refund and loan automation bot for Halden Trail"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
